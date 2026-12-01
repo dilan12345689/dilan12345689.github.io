@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 40px;
+}
+
+h1, h2 {
+    color: #43a047;
+}
+
+p {
+    font-size: 18px;
+}
+
+.destacado {
+  background-color: #fff3cd;
+  border-left: 4px solid #f9a825;
+  padding-left: 12px;
+}
