@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f0f4f8;
@@ -16,4 +20,17 @@ p {
   background-color: #fff3cd;
   border-left: 4px solid #f9a825;
   padding-left: 12px;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
