@@ -46,13 +46,13 @@ Del 30 de noviembre al 6 de diciembre. Meta: **una página personal publicada en
 20. `line-height: 1.6` en el `body` y tamaños en `rem`.
 21. Agregar `:hover` + `transition` a los links y a un botón.
 
-## Día 6 — Responsive (5/12)
+## Día 6 — Responsive (4/12, junto con el día 5)
 
 22. `img { max-width: 100%; height: auto; }` y agregar una foto propia.
 23. `@media (max-width: 600px)` que ponga el `nav` en columna.
 24. Probar achicando la ventana del navegador hasta que parezca un celular.
 
-## Día 7 — Publicar con GitHub Pages (6/12)
+## Día 7 — Publicar con GitHub Pages (7/12)
 
 25. Escribir `README.md` explicando qué es la página.
 26. Crear el repo `dilan12345689.github.io` en GitHub y subir todo.
