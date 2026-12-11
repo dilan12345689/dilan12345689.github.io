@@ -92,6 +92,8 @@ img {
   padding: 8px 18px;
   border-radius: 999px;
   text-decoration: none;
+  border: none;
+  cursor: pointer;
 }
 
 .boton:hover {

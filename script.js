@@ -25,4 +25,24 @@ subtitulo.classList.add("destacado");
 
 document.title = "Dilan — aprendiendo a programar";
 
-document.querySelector(".no-existe").textContent = "hola";
+const boton = document.querySelector("#btn-saludo");
+const mensaje = document.querySelector("#mensaje");
+
+console.log(boton);
+console.log(mensaje);
+
+boton.addEventListener("click", function () {
+  mensaje.textContent = "¡Hola! Gracias por hacer clic 👋";
+});
+
+const btnColor = document.querySelector("#btn-color");
+
+btnColor.addEventListener("click", () => {
+  titulo.style.color = "#e53935";
+});
+
+function saludar() {
+  console.log("¡Hola desde la función!");
+}
+
+boton.addEventListener("click", saludar);
