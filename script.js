@@ -46,3 +46,25 @@ function saludar() {
 }
 
 boton.addEventListener("click", saludar);
+
+let puntos = 0;
+
+const puntosTexto = document.querySelector("#puntos");
+const btnSumar = document.querySelector("#btn-sumar");
+const btnReiniciar = document.querySelector("#btn-reiniciar");
+const aviso = document.querySelector("#aviso");
+
+btnSumar.addEventListener("click", () => {
+  puntos = puntos + 1;
+  puntosTexto.textContent = puntos;
+
+    if (puntos >= 10) {
+    aviso.textContent = "¡Vas bien! 🎉";
+  }
+});
+
+btnReiniciar.addEventListener("click", () => {
+  puntos = 0;
+  puntosTexto.textContent = puntos;
+  aviso.textContent = "";
+});
