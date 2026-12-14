@@ -125,3 +125,7 @@ img {
     flex-direction: column;
   }
 }
+
+#lista-proyectos li {
+  margin-bottom: 6px;
+}

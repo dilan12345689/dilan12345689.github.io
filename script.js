@@ -68,3 +68,18 @@ btnReiniciar.addEventListener("click", () => {
   puntosTexto.textContent = puntos;
   aviso.textContent = "";
 });
+
+const proyectos = ["Mi página", "Contador de puntos", "Adivinador"];
+proyectos.push("Mi portfolio");
+
+console.log(proyectos);
+console.log(proyectos[0]);
+console.log(proyectos.length);
+
+const listaProyectos = document.querySelector("#lista-proyectos");
+
+for (const proyecto of proyectos) {
+  const li = document.createElement("li");
+  li.textContent = proyecto;
+  listaProyectos.appendChild(li);
+}
