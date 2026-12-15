@@ -101,13 +101,14 @@ btnAgregar.addEventListener("click", () => {
   listaProyectos.appendChild(li);
 
   inputProyecto.value = "";
+
+  agregados = agregados + 1;
+  aviso.textContent = `Agregaste ${agregados} proyecto(s)`;
 });
 
 let agregados = 0;
 
 inputProyecto.addEventListener("keydown", (evento) => {
-    agregados = agregados + 1;
-  aviso.textContent = `Agregaste ${agregados} proyecto(s)`;
   if (evento.key === "Enter") {
     btnAgregar.click();
   }
