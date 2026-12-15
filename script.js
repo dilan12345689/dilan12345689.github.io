@@ -83,3 +83,32 @@ for (const proyecto of proyectos) {
   li.textContent = proyecto;
   listaProyectos.appendChild(li);
 }
+
+const inputProyecto = document.querySelector("#nuevo-proyecto");
+const btnAgregar = document.querySelector("#btn-agregar");
+
+btnAgregar.addEventListener("click", () => {
+  const texto = inputProyecto.value;
+
+    if (texto === "") {
+    aviso.textContent = "Escribí un nombre primero";
+    return;
+  }
+  proyectos.push(texto);
+
+  const li = document.createElement("li");
+  li.textContent = texto;
+  listaProyectos.appendChild(li);
+
+  inputProyecto.value = "";
+});
+
+let agregados = 0;
+
+inputProyecto.addEventListener("keydown", (evento) => {
+    agregados = agregados + 1;
+  aviso.textContent = `Agregaste ${agregados} proyecto(s)`;
+  if (evento.key === "Enter") {
+    btnAgregar.click();
+  }
+});
