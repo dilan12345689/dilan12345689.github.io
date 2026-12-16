@@ -86,6 +86,7 @@ for (const proyecto of proyectos) {
 
 const inputProyecto = document.querySelector("#nuevo-proyecto");
 const btnAgregar = document.querySelector("#btn-agregar");
+let agregados = 0;
 
 btnAgregar.addEventListener("click", () => {
   const texto = inputProyecto.value;
@@ -105,8 +106,6 @@ btnAgregar.addEventListener("click", () => {
   agregados = agregados + 1;
   aviso.textContent = `Agregaste ${agregados} proyecto(s)`;
 });
-
-let agregados = 0;
 
 inputProyecto.addEventListener("keydown", (evento) => {
   if (evento.key === "Enter") {
