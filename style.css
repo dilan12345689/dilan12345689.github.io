@@ -47,6 +47,11 @@ img {
   height: auto;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 .destacado {
   background-color: #fff3cd;
   border-left: 4px solid #f9a825;
