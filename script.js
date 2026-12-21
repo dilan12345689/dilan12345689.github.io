@@ -72,8 +72,12 @@ btnReiniciar.addEventListener("click", () => {
   aviso.textContent = "";
 });
 
-const proyectos = ["Mi página", "Contador de puntos", "Adivinador"];
-proyectos.push("Mi portfolio");
+let proyectos = ["Mi página", "Contador de puntos", "Adivinador", "Mi portfolio"];
+
+const guardado = localStorage.getItem("proyectos");
+if (guardado) {
+  proyectos = JSON.parse(guardado);
+}
 
 console.log(proyectos);
 console.log(proyectos[0]);
@@ -99,6 +103,7 @@ btnAgregar.addEventListener("click", () => {
     return;
   }
   proyectos.push(texto);
+  localStorage.setItem("proyectos", JSON.stringify(proyectos));
 
   const li = document.createElement("li");
   li.textContent = texto;

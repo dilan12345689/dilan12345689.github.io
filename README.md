@@ -1,10 +1,10 @@
-# Quien soy 
+# Quién soy
 
-Me llamo Dilan un adolecente que quiere aprender a programar a hacer paginas 
+Me llamo Dilan, un adolescente que quiere aprender a programar y a hacer páginas. 
 
 ## Mis propósitos
 
-Quiero vernder las paginas hechas por mi para despues ganar plata y poder ayudar a mi familia economicamente
+Quiero vender las páginas hechas por mí para después ganar plata y poder ayudar a mi familia económicamente.
 
 ## Mi página personal
 
