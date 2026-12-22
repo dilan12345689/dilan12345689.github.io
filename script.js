@@ -85,11 +85,16 @@ console.log(proyectos.length);
 
 const listaProyectos = document.querySelector("#lista-proyectos");
 
-for (const proyecto of proyectos) {
-  const li = document.createElement("li");
-  li.textContent = proyecto;
-  listaProyectos.appendChild(li);
+function dibujarProyectos() {
+  listaProyectos.innerHTML = "";
+  for (const proyecto of proyectos) {
+    const li = document.createElement("li");
+    li.textContent = proyecto;
+    listaProyectos.appendChild(li);
+  }
 }
+
+dibujarProyectos();
 
 const inputProyecto = document.querySelector("#nuevo-proyecto");
 const btnAgregar = document.querySelector("#btn-agregar");
@@ -105,9 +110,7 @@ btnAgregar.addEventListener("click", () => {
   proyectos.push(texto);
   localStorage.setItem("proyectos", JSON.stringify(proyectos));
 
-  const li = document.createElement("li");
-  li.textContent = texto;
-  listaProyectos.appendChild(li);
+  dibujarProyectos();
 
   inputProyecto.value = "";
 
