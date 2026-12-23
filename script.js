@@ -87,9 +87,18 @@ const listaProyectos = document.querySelector("#lista-proyectos");
 
 function dibujarProyectos() {
   listaProyectos.innerHTML = "";
-  for (const proyecto of proyectos) {
+  for (let i = 0; i < proyectos.length; i++) {
     const li = document.createElement("li");
-    li.textContent = proyecto;
+    li.textContent = proyectos[i];
+    const boton = document.createElement("button");
+    boton.textContent = "✕";
+    boton.classList.add("boton-borrar");
+    boton.addEventListener("click", () => {
+      proyectos.splice(i, 1);
+      localStorage.setItem("proyectos", JSON.stringify(proyectos));
+      dibujarProyectos();
+    });
+    li.appendChild(boton);
     listaProyectos.appendChild(li);
   }
 }
